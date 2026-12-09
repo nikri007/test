@@ -99,6 +99,24 @@ python3 trader-pick/pick.py pick RELIANCE TCS INFY   # after 3:45 PM IST
 python3 trader-pick/pick.py follow                   # how the picks stand
 ```
 
+## Intraday trial (NSE, same day, paper first)
+
+`trader-intraday` is the same-day cousin of the pick: a strong stock in a
+short dip that opens 2% to 4.5% lower, bought between 9:16 and 9:30 AM with a
+3% stop and sold by 3:10 PM. It was the only one of seven intraday ideas that
+still showed a profit after Groww's charges, and the year of data it had
+never seen could not confirm it (3 trades, 1 in profit). About half its
+trades lost in the tests and it traded 3 to 14 times a year. It runs on
+paper, with no money, until its own record since 9 Dec 2026 qualifies. Read
+`trader-intraday/SKILL.md` before using it.
+
+```bash
+python3 trader-intraday/intraday.py plan       # after 3:45 PM IST: tomorrow's watch list
+python3 trader-intraday/intraday.py check      # 9:16 to 9:30 AM IST: one ticket or NO TRADE
+python3 trader-intraday/intraday.py result     # after 3:10 PM IST: the ticket after charges
+python3 trader-intraday/intraday.py backtest   # the test, and the record since the rule was fixed
+```
+
 ## How to use it
 
 Everything lands in a `trader/` folder in your project, and each skill reads
